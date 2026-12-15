@@ -1,0 +1,20 @@
+module HearingAid
+{
+    imports
+    {
+        Base
+    }
+
+    item HearingAid
+    {
+        DisplayCategory = Accessory,
+        ItemType = base:clothing,
+        Weight = 0.1,
+        Icon = Earbuds,
+        BodyLocation = base:ears,
+        ClothingItem = Earring_Stud_Silver_Both,
+        WorldStaticModel = EarBuds,
+        Tooltip = Tooltip_HearingAid,
+        Tags = base:hasmetal;base:miscelectronic,
+    }
+}

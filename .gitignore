@@ -1,0 +1,11 @@
+# OS / edytory
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# archiwa / buildy
+*.zip
+*.7z
+build/

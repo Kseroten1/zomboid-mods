@@ -1,0 +1,29 @@
+module HearingAid
+{
+    imports
+    {
+        Base
+    }
+
+    craftRecipe CraftHearingAid
+    {
+        timedAction = MakingElectrical,
+        time = 120,
+        SkillRequired = Electricity:2,
+        Tags = AnySurfaceCraft,
+        category = Electrical,
+        xpAward = Electricity:10,
+        inputs
+        {
+            item 1 [Base.Earbuds;Base.Headphones],
+            item 1 [Base.Amplifier],
+            item 1 [Base.Battery],
+            item 1 [Base.ElectronicsScrap],
+            item 1 tags[base:screwdriver] mode:keep,
+        }
+        outputs
+        {
+            item 1 HearingAid.HearingAid,
+        }
+    }
+}

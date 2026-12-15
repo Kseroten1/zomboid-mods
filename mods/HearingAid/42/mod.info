@@ -1,0 +1,4 @@
+name=Hearing Aid (Aparat sluchowy)
+id=HearingAid
+description=Craftowalny aparat sluchowy. Noszony w uszach niweluje ceche Gluchy oraz Niedoslyszacy. Po zdjeciu cecha wraca.
+versionMin=42.0.0
