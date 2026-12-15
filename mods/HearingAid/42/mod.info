@@ -1,4 +1,4 @@
-name=Hearing Aid (Aparat sluchowy)
+name=Hearing Aid
 id=HearingAid
-description=Craftowalny aparat sluchowy. Noszony w uszach niweluje ceche Gluchy oraz Niedoslyszacy. Po zdjeciu cecha wraca.
+description=A craftable hearing aid. Worn in the ears, it cancels the Deaf and Hard of Hearing traits. Take it off and they come back.
 versionMin=42.0.0

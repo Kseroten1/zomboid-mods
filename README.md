@@ -1,35 +1,35 @@
 # Project Zomboid Mods
 
-Kolekcja modów do **Project Zomboid** (Build 42).
+A collection of mods for **Project Zomboid** (Build 42).
 
-## Mody
+## Mods
 
-| Mod | Opis | Build |
+| Mod | Description | Build |
 |---|---|---|
-| [HearingAid](mods/HearingAid) | Craftowalny aparat słuchowy. Noszony w uszach znosi cechy *Głuchy* i *Niedosłyszący*, a po zdjęciu cechy wracają. | 42 |
+| [HearingAid](mods/HearingAid) | A craftable hearing aid. Worn in the ears, it cancels the *Deaf* and *Hard of Hearing* traits; take it off and they come back. | 42 |
 
-## Instalacja
+## Installation
 
-Skopiuj folder moda z `mods/` (np. `mods/HearingAid`) do:
+Copy the mod's folder from `mods/` (e.g. `mods/HearingAid`) to:
 
 ```
 %USERPROFILE%\Zomboid\mods\
 ```
 
-Potem włącz mod w menu **Mody** w grze. W multiplayerze mod musi być też na serwerze.
+Then enable the mod in the in-game **Mods** menu. For multiplayer, the mod must also be installed on the server.
 
-## Struktura moda (Build 42)
+## Mod layout (Build 42)
 
 ```
-mods/<NazwaModa>/
-├── common/            # pliki wspólne dla wszystkich wersji (folder wymagany przez grę)
+mods/<ModName>/
+├── common/            # files shared by all game versions (folder required by the game)
 └── 42/
     ├── mod.info
     └── media/
-        ├── scripts/   # przedmioty, przepisy (craftRecipe)
+        ├── scripts/   # items, recipes (craftRecipe)
         └── lua/
             ├── client/
             ├── server/
             └── shared/
-                └── Translate/<JĘZYK>/*.json
+                └── Translate/<LANGUAGE>/*.json
 ```

@@ -1,20 +1,24 @@
-# Hearing Aid (Aparat słuchowy)
+# Hearing Aid
 
-Craftowalny aparat słuchowy do Project Zomboid, Build 42.
+A craftable hearing aid for Project Zomboid, Build 42.
 
-## Działanie
+## How it works
 
-- Noszony w uszach (miejsce na kolczyki) zdejmuje cechy **Głuchy** i **Niedosłyszący**.
-- Po zdjęciu aparatu przywraca tylko te cechy, które sam zdjął.
-- Zmiana działa po stronie gracza i w multiplayerze jest wysyłana na serwer (`SyncXp`).
+- Worn in the ears (the earring slot), it removes the **Deaf** and **Hard of Hearing** traits.
+- When taken off, it restores only the traits it removed itself.
+- The change is applied on the player's side and, in multiplayer, sent to the server (`SyncXp`).
 
-## Przepis: „Zrób aparat słuchowy” (Elektryka)
+## Recipe: "Make Hearing Aid" (Electrical)
 
-- Wymaga: Elektryka 2
-- Zużywa: słuchawki douszne albo nauszne, wzmacniacz, baterię, złom elektroniczny
-- Narzędzie: śrubokręt (zostaje)
-- Daje: 10 XP Elektryki
+- Requires: Electrical 2
+- Consumes: earbuds or headphones, amplifier, battery, electronics scrap
+- Tool: screwdriver (kept)
+- Gives: 10 Electrical XP
+
+## Translations
+
+English, Polish.
 
 ## Status
 
-Nieprzetestowany w grze, zwłaszcza w multiplayerze.
+Not yet tested in-game, especially in multiplayer.
