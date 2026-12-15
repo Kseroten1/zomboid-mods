@@ -1,3 +1,4 @@
 {
-    "Tooltip_HearingAid": "Worn in the ears, it cancels the Deaf and Hard of Hearing traits. Remove it and they come back."
+    "Tooltip_HearingAid": "Worn in the ears, it turns Deaf into Hard of Hearing and cancels Hard of Hearing. Runs on a battery (a full one lasts about 3 days). Traits come back when removed or when the battery dies.",
+    "Tooltip_HearingAidUnfitted": "Still needs fitting. Requires both arms broken, at least one of them an open fracture."
 }

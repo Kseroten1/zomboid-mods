@@ -5,6 +5,17 @@ module HearingAid
         Base
     }
 
+    item HearingAidUnfitted
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = Earbuds,
+        WorldStaticModel = EarBuds,
+        Tooltip = Tooltip_HearingAidUnfitted,
+        Tags = base:hasmetal;base:miscelectronic,
+    }
+
     item HearingAid
     {
         DisplayCategory = Accessory,

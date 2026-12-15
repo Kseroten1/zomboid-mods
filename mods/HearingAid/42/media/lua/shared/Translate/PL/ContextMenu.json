@@ -1,0 +1,17 @@
+{
+    "ContextMenu_HA_BreakOwnArm": "Złam sobie rękę",
+    "ContextMenu_HA_BreakArmOf": "Złam rękę: %1",
+    "ContextMenu_HA_LeftArm": "Lewa ręka",
+    "ContextMenu_HA_RightArm": "Prawa ręka",
+    "ContextMenu_HA_ConsentOn": "Pozwól innym łamać mi ręce",
+    "ContextMenu_HA_ConsentOff": "Nie pozwalaj innym łamać mi rąk",
+    "ContextMenu_HA_Fit": "Dopasuj aparat słuchowy",
+    "ContextMenu_HA_ReplaceBattery": "Wymień baterię w aparacie (naładowanie: %1%)",
+    "ContextMenu_HA_NeedBlunt": "Potrzebujesz tępej broni w ręce.",
+    "ContextMenu_HA_AlreadyBroken": "Ta ręka jest już złamana.",
+    "ContextMenu_HA_SelfOnlyFirst": "Sam możesz złamać tylko pierwszą rękę. Drugą musi złamać ci inny gracz.",
+    "ContextMenu_HA_TooFar": "Jesteś za daleko.",
+    "ContextMenu_HA_NeedBothBroken": "Obie ręce muszą być złamane.",
+    "ContextMenu_HA_NeedOpen": "Co najmniej jedno złamanie musi być otwarte.",
+    "ContextMenu_HA_NoBattery": "Potrzebujesz baterii z ładunkiem."
+}

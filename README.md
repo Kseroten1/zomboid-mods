@@ -6,7 +6,7 @@ A collection of mods for **Project Zomboid** (Build 42).
 
 | Mod | Description | Build |
 |---|---|---|
-| [HearingAid](mods/HearingAid) | A craftable hearing aid. Worn in the ears, it cancels the *Deaf* and *Hard of Hearing* traits; take it off and they come back. | 42 |
+| [HearingAid](mods/HearingAid) | A hardcore, battery-powered hearing aid that softens the *Deaf* trait. Fitting it requires both arms broken (one an open fracture). | 42 |
 
 ## Installation
 

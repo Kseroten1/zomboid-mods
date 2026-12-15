@@ -1,0 +1,17 @@
+{
+    "ContextMenu_HA_BreakOwnArm": "Break Your Own Arm",
+    "ContextMenu_HA_BreakArmOf": "Break Arm: %1",
+    "ContextMenu_HA_LeftArm": "Left Arm",
+    "ContextMenu_HA_RightArm": "Right Arm",
+    "ContextMenu_HA_ConsentOn": "Allow Others to Break My Arms",
+    "ContextMenu_HA_ConsentOff": "Don't Allow Others to Break My Arms",
+    "ContextMenu_HA_Fit": "Fit Hearing Aid",
+    "ContextMenu_HA_ReplaceBattery": "Replace Hearing Aid Battery (charge: %1%)",
+    "ContextMenu_HA_NeedBlunt": "You need a blunt weapon in your hand.",
+    "ContextMenu_HA_AlreadyBroken": "That arm is already broken.",
+    "ContextMenu_HA_SelfOnlyFirst": "You can only break your first arm yourself. Another player has to break the second one.",
+    "ContextMenu_HA_TooFar": "You are too far away.",
+    "ContextMenu_HA_NeedBothBroken": "Both arms must be broken.",
+    "ContextMenu_HA_NeedOpen": "At least one fracture must be open.",
+    "ContextMenu_HA_NoBattery": "You need a battery with charge."
+}
