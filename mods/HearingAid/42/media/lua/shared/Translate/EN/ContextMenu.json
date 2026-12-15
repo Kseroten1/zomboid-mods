@@ -13,5 +13,13 @@
     "ContextMenu_HA_TooFar": "You are too far away.",
     "ContextMenu_HA_NeedBothBroken": "Both arms must be broken.",
     "ContextMenu_HA_NeedOpen": "At least one fracture must be open.",
-    "ContextMenu_HA_NoBattery": "You need a battery with charge."
+    "ContextMenu_HA_NoBattery": "You need a battery with charge.",
+    "ContextMenu_HA_Charger": "Battery Charger",
+    "ContextMenu_HA_ChargeGrid": "Charge from Electricity (Generator)",
+    "ContextMenu_HA_ChargeCar": "Charge from Car Battery",
+    "ContextMenu_HA_BatteryEntry": "%1: %2% (capacity %3%)",
+    "ContextMenu_HA_NoCharger": "There is no battery charger here.",
+    "ContextMenu_HA_NoPower": "No electricity. You need a generator in range.",
+    "ContextMenu_HA_NoCarBattery": "You need a car battery with enough charge in your inventory.",
+    "ContextMenu_HA_NothingToCharge": "You have no batteries to charge."
 }

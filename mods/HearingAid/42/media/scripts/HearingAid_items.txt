@@ -28,4 +28,25 @@ module HearingAid
         Tooltip = Tooltip_HearingAid,
         Tags = base:hasmetal;base:miscelectronic,
     }
+    item BatteryCharger
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        Weight = 1.0,
+        Icon = CarBatteryCharger,
+        WorldStaticModel = CarBatteryCharger,
+        Tooltip = Tooltip_BatteryCharger,
+        Tags = base:hasmetal;base:miscelectronic,
+    }
+
+    item ImprovisedBatteryCell
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        Weight = 0.15,
+        Icon = Battery,
+        WorldStaticModel = Battery,
+        Tooltip = Tooltip_ImprovisedBatteryCell,
+        Tags = base:hasmetal,
+    }
 }

@@ -1,4 +1,6 @@
 {
     "Tooltip_HearingAid": "Worn in the ears, it turns Deaf into Hard of Hearing and cancels Hard of Hearing. Runs on a battery (a full one lasts about 3 days). Traits come back when removed or when the battery dies.",
-    "Tooltip_HearingAidUnfitted": "Still needs fitting. Requires both arms broken, at least one of them an open fracture."
+    "Tooltip_HearingAidUnfitted": "Still needs fitting. Requires both arms broken, at least one of them an open fracture.",
+    "Tooltip_BatteryCharger": "Put it on the ground and right-click it. Charges batteries from electricity (a generator) or from a car battery. Every charge lowers the battery capacity.",
+    "Tooltip_ImprovisedBatteryCell": "Charge it in a battery charger to turn it into a battery with 60% capacity."
 }

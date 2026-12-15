@@ -30,4 +30,48 @@ module HearingAid
             item 1 HearingAid.HearingAidUnfitted,
         }
     }
+    craftRecipe CraftBatteryCharger
+    {
+        timedAction = MakingElectrical,
+        time = 200,
+        SkillRequired = Electricity:3,
+        Tags = AnySurfaceCraft,
+        category = Electrical,
+        xpAward = Electricity:10,
+        inputs
+        {
+            item 2 [Base.ElectricWire],
+            item 3 [Base.ElectronicsScrap],
+            item 1 [Base.LightBulb],
+            item 1 [Base.DuctTape],
+            item 1 tags[base:screwdriver] mode:keep,
+        }
+        outputs
+        {
+            item 1 HearingAid.BatteryCharger,
+        }
+    }
+
+    craftRecipe CraftImprovisedBatteryCell
+    {
+        timedAction = MakingElectrical,
+        time = 150,
+        SkillRequired = Electricity:5,
+        Tags = AnySurfaceCraft,
+        category = Electrical,
+        xpAward = Electricity:8,
+        inputs
+        {
+            item 1 [Base.Battery],
+            item 1 [Base.Charcoal],
+            item 1 [Base.Salt],
+            item 1 [Base.ElectricWire],
+            item 1 [Base.DuctTape],
+            item 1 tags[base:screwdriver] mode:keep,
+        }
+        outputs
+        {
+            item 1 HearingAid.ImprovisedBatteryCell,
+        }
+    }
 }

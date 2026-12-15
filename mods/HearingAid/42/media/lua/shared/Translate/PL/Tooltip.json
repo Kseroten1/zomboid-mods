@@ -1,4 +1,6 @@
 {
     "Tooltip_HearingAid": "Noszony w uszach zmienia cechę Głuchy w Niedosłyszący, a cechę Niedosłyszący znosi. Działa na baterię (pełna starcza na ok. 3 dni). Po zdjęciu albo rozładowaniu cechy wracają.",
-    "Tooltip_HearingAidUnfitted": "Trzeba go jeszcze dopasować. Wymaga dwóch złamanych rąk, w tym co najmniej jednego złamania otwartego."
+    "Tooltip_HearingAidUnfitted": "Trzeba go jeszcze dopasować. Wymaga dwóch złamanych rąk, w tym co najmniej jednego złamania otwartego.",
+    "Tooltip_BatteryCharger": "Połóż na ziemi i kliknij prawym przyciskiem. Ładuje baterie z prądu (generator) albo z akumulatora samochodowego. Każde ładowanie zmniejsza pojemność baterii.",
+    "Tooltip_ImprovisedBatteryCell": "Naładuj w ładowarce do baterii, a stanie się baterią z pojemnością 60%."
 }

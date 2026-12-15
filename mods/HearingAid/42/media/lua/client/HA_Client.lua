@@ -2,6 +2,8 @@ require "HearingAid/HA_Core"
 require "TimedActions/HABreakArmAction"
 require "TimedActions/HAFitAction"
 require "TimedActions/HAReplaceBatteryAction"
+require "HearingAid/HA_Battery"
+require "TimedActions/HAChargeBatteryAction"
 
 local HA = HearingAid
 
@@ -87,6 +89,73 @@ local function setConsent(playerObj, value)
     end
 end
 
+-- ---------------------------------------------------------------- battery charger
+
+local function findChargerSquare(worldobjects)
+    for _, obj in ipairs(worldobjects) do
+        local sq = obj:getSquare()
+        if sq and HA.findChargerOn(sq) then return sq end
+    end
+    return nil
+end
+
+local function chargeableItems(playerObj)
+    local result = {}
+    local inv = playerObj:getInventory()
+    for _, t in ipairs({ "Base.Battery", HA.CELL }) do
+        local list = inv:getAllTypeRecurse(t)
+        for i = 0, list:size() - 1 do
+            local it = list:get(i)
+            if HA.canCharge(it) and #result < 10 then table.insert(result, it) end
+        end
+    end
+    return result
+end
+
+local function onCharge(playerObj, square, item, source)
+    ISInventoryPaneContextMenu.transferIfNeeded(playerObj, item)
+    if source == "car" then
+        local car = HA.findCarBattery(playerObj)
+        if car then ISInventoryPaneContextMenu.transferIfNeeded(playerObj, car) end
+    end
+    if luautils.walkAdj(playerObj, square, true) then
+        ISTimedActionQueue.add(HAChargeBatteryAction:new(playerObj, square, item, source))
+    end
+end
+
+local function itemLabel(item)
+    local charge = math.floor(item:getCurrentUsesFloat() * 100 + 0.5)
+    local cap = math.floor(HA.getCap(item) * 100 + 0.5)
+    return getText("ContextMenu_HA_BatteryEntry", item:getDisplayName(), charge, cap)
+end
+
+local function addChargerMenu(context, playerObj, square)
+    local root = context:addOption(getText("ContextMenu_HA_Charger"), nil, nil)
+    local menu = ISContextMenu:getNew(context)
+    context:addSubMenu(root, menu)
+    local items = chargeableItems(playerObj)
+
+    for _, source in ipairs({ "grid", "car" }) do
+        local key = source == "grid" and "ContextMenu_HA_ChargeGrid" or "ContextMenu_HA_ChargeCar"
+        local option = menu:addOption(getText(key), nil, nil)
+        if #items == 0 then
+            addTooltip(option, "ContextMenu_HA_NothingToCharge")
+        elseif source == "grid" and not HA.hasPower(square) then
+            addTooltip(option, "ContextMenu_HA_NoPower")
+        elseif source == "car" and not HA.findCarBattery(playerObj) then
+            addTooltip(option, "ContextMenu_HA_NoCarBattery")
+        else
+            local sub = ISContextMenu:getNew(menu)
+            menu:addSubMenu(option, sub)
+            for _, it in ipairs(items) do
+                local o = sub:addOption(itemLabel(it), playerObj, onCharge, square, it, source)
+                local problem = HA.chargeProblem(playerObj, square, it, source)
+                if problem then addTooltip(o, problem) end
+            end
+        end
+    end
+end
+
 -- ---------------------------------------------------------------- world menu
 
 Events.OnFillWorldObjectContextMenu.Add(function(playerNum, context, worldobjects, test)
@@ -99,6 +168,9 @@ Events.OnFillWorldObjectContextMenu.Add(function(playerNum, context, worldobject
         local name = other:getDisplayName() or other:getUsername() or "?"
         addBreakMenu(context, playerObj, other, getText("ContextMenu_HA_BreakArmOf", name))
     end
+
+    local chargerSquare = findChargerSquare(worldobjects)
+    if chargerSquare then addChargerMenu(context, playerObj, chargerSquare) end
 
     local allowed = playerObj:getModData().HA_AllowArmBreak
     context:addOption(getText(allowed and "ContextMenu_HA_ConsentOff" or "ContextMenu_HA_ConsentOn"),

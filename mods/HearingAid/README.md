@@ -37,6 +37,27 @@ Right-click the world:
   away: bandage, disinfect, stitch, splint. The open fracture still counts after stitching, until
   the bone heals. A natural fracture with a deep wound on the same arm also counts.
 
+## Batteries: charging, wear and improvised cells
+
+The power grid goes down, so charging needs a **generator** (or a car battery).
+
+- **Battery Charger** — crafting (Electrical 3): 2× electric wire, 3× electronics scrap, light bulb,
+  duct tape; screwdriver (kept).
+- Put the charger **on the ground** and right-click it → **Battery Charger**:
+  - **Charge from Electricity (Generator)** — the charger's square must have power.
+  - **Charge from Car Battery** — carry a car battery; it loses 5% charge per full battery charged.
+  - A full charge takes a while; you have to stay next to the charger.
+- **Wear:** every full charge removes **10 points of capacity** (partial charges count
+  proportionally). A battery charges only up to its capacity, so it lasts less and less.
+  At **5% or less it is dead** and can no longer be charged. Charged batteries show their
+  capacity in the name, e.g. *Battery (capacity 70%)*.
+- **Improvised Battery Cell** — crafting (Electrical 5): any battery (as the casing), charcoal,
+  salt, electric wire, duct tape; screwdriver (kept). Charge it in the charger and it becomes a
+  battery with **60% capacity**. Dead batteries are good casings.
+- Swapping the battery in the hearing aid keeps each battery's capacity.
+
+All numbers are constants at the top of `lua/shared/HearingAid/HA_Battery.lua`.
+
 ## Multiplayer
 
 Designed for multiplayer: arm breaking, fitting and battery changes run as timed actions on the

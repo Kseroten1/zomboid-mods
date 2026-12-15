@@ -2,5 +2,9 @@
     "IGUI_HA_NoConsent": "This player has not agreed to have their arm broken.",
     "IGUI_HA_Fracture": "Fracture!",
     "IGUI_HA_OpenFracture": "Open fracture!",
-    "IGUI_HA_BatteryDead": "The hearing aid battery is dead."
+    "IGUI_HA_BatteryDead": "The hearing aid battery is dead.",
+    "IGUI_HA_BatteryName": "Battery (capacity %1%)",
+    "IGUI_HA_DeadBatteryName": "Dead Battery (capacity %1%)",
+    "IGUI_HA_BatteryWornOut": "This battery is dead and cannot be charged anymore.",
+    "IGUI_HA_Charged": "Battery charged"
 }

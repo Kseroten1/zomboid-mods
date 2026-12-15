@@ -1,4 +1,6 @@
 {
     "HearingAid.HearingAid": "Hearing Aid",
-    "HearingAid.HearingAidUnfitted": "Unfitted Hearing Aid"
+    "HearingAid.HearingAidUnfitted": "Unfitted Hearing Aid",
+    "HearingAid.BatteryCharger": "Battery Charger",
+    "HearingAid.ImprovisedBatteryCell": "Improvised Battery Cell"
 }

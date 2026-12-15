@@ -6,7 +6,7 @@ A collection of mods for **Project Zomboid** (Build 42).
 
 | Mod | Description | Build |
 |---|---|---|
-| [HearingAid](mods/HearingAid) | A hardcore, battery-powered hearing aid that softens the *Deaf* trait. Fitting it requires both arms broken (one an open fracture). | 42 |
+| [HearingAid](mods/HearingAid) | A hardcore, battery-powered hearing aid that softens the *Deaf* trait. Fitting it requires both arms broken (one an open fracture). Includes a generator-powered battery charger with battery wear and improvised battery cells. | 42 |
 
 ## Installation
 

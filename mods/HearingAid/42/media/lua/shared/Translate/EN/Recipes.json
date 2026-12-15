@@ -1,3 +1,5 @@
 {
-    "CraftHearingAid": "Assemble Hearing Aid"
+    "CraftHearingAid": "Assemble Hearing Aid",
+    "CraftBatteryCharger": "Make Battery Charger",
+    "CraftImprovisedBatteryCell": "Make Improvised Battery Cell (from a used battery)"
 }

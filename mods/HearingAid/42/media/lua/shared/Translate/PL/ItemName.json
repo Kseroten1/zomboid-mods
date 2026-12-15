@@ -1,4 +1,6 @@
 {
     "HearingAid.HearingAid": "Aparat słuchowy",
-    "HearingAid.HearingAidUnfitted": "Niedopasowany aparat słuchowy"
+    "HearingAid.HearingAidUnfitted": "Niedopasowany aparat słuchowy",
+    "HearingAid.BatteryCharger": "Ładowarka do baterii",
+    "HearingAid.ImprovisedBatteryCell": "Prowizoryczne ogniwo"
 }

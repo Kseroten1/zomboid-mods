@@ -13,5 +13,13 @@
     "ContextMenu_HA_TooFar": "Jesteś za daleko.",
     "ContextMenu_HA_NeedBothBroken": "Obie ręce muszą być złamane.",
     "ContextMenu_HA_NeedOpen": "Co najmniej jedno złamanie musi być otwarte.",
-    "ContextMenu_HA_NoBattery": "Potrzebujesz baterii z ładunkiem."
+    "ContextMenu_HA_NoBattery": "Potrzebujesz baterii z ładunkiem.",
+    "ContextMenu_HA_Charger": "Ładowarka do baterii",
+    "ContextMenu_HA_ChargeGrid": "Ładuj z prądu (generator)",
+    "ContextMenu_HA_ChargeCar": "Ładuj z akumulatora samochodowego",
+    "ContextMenu_HA_BatteryEntry": "%1: %2% (pojemność %3%)",
+    "ContextMenu_HA_NoCharger": "Tu nie ma ładowarki do baterii.",
+    "ContextMenu_HA_NoPower": "Brak prądu. Potrzebny jest generator w zasięgu.",
+    "ContextMenu_HA_NoCarBattery": "Potrzebujesz akumulatora samochodowego z wystarczającym ładunkiem w ekwipunku.",
+    "ContextMenu_HA_NothingToCharge": "Nie masz baterii do naładowania."
 }
