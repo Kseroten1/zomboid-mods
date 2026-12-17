@@ -4,11 +4,15 @@ A collection of mods for **Project Zomboid** (Build 42).
 
 ## Mods
 
-| Mod | Description | Build |
-|---|---|---|
-| [HearingAid](mods/HearingAid) | A hardcore, battery-powered hearing aid that softens the *Deaf* trait. Fitting it requires both arms broken (one an open fracture). Includes a generator-powered battery charger with battery wear and improvised battery cells. | 42 |
+| Mod | Description | Build | Workshop |
+|---|---|---|---|
+| [HearingAid](mods/HearingAid) | A hardcore, battery-powered hearing aid that softens the *Deaf* trait. Fitting it requires both arms broken (one an open fracture). Includes a generator-powered battery charger with battery wear and improvised battery cells. | 42 | [Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3857824244) |
 
 ## Installation
+
+Easiest: subscribe on the Steam Workshop (link in the table) — the game downloads the mod for you, also when joining a server.
+
+Manual install:
 
 Copy the mod's folder from `mods/` (e.g. `mods/HearingAid`) to:
 

@@ -1,5 +1,7 @@
 # Hearing Aid
 
+**Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3857824244
+
 A hardcore, craftable hearing aid for Project Zomboid, Build 42. It partly makes up for the
 **Deaf** trait (-12 points) — but you have to suffer for it.
 

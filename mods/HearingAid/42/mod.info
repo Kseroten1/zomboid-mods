@@ -1,4 +1,5 @@
 name=Hearing Aid
 id=HearingAid
+poster=poster.png
 description=A hardcore, battery-powered hearing aid that softens the Deaf trait. Fitting it requires both arms broken, at least one an open fracture.
 versionMin=42.0.0
