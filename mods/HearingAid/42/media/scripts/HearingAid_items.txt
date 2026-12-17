@@ -23,7 +23,7 @@ module HearingAid
         Weight = 0.1,
         Icon = Earbuds,
         BodyLocation = base:ears,
-        ClothingItem = Earring_Stud_Silver_Both,
+        ClothingItem = HearingAid_Worn,
         WorldStaticModel = EarBuds,
         Tooltip = Tooltip_HearingAid,
         Tags = base:hasmetal;base:miscelectronic,

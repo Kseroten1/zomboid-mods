@@ -25,6 +25,8 @@ A hardcore, craftable hearing aid for Project Zomboid, Build 42. It partly makes
    - Requires **both arms broken**, and **at least one of them an open fracture**
    - Arm pain makes the action slower.
 
+**Rare find:** about 1 in 2137 dead zombies carries a fitted hearing aid. It always comes with an **empty battery**, so you have to insert a charged one before it does anything. It uses its own clothing model, so it never replaces any vanilla earrings.
+
 ## Breaking arms
 
 Right-click the world:

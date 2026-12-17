@@ -95,7 +95,7 @@ end
 
 function HA.getCharge(aid)
     local c = aid:getModData().HA_Charge
-    if c == nil then return 1.0 end
+    if c == nil then return 0 end -- unknown origin: treat as empty
     return c
 end
 
